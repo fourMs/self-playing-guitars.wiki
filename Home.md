@@ -1,4 +1,4 @@
-Welcome to the InteractiveGuitar wiki!
+Welcome to the Self-playing Guitars wiki!
 
 The interactive extension board consists of an electret microphone, an IR-Proximity sensor, a 3-axis accelerometer, and RGB led and a driver chip for interfacing RGB led strip. 
 The interactive extension board is divided into two parts bridged by cables. One of the boards accommodates the sensors while the other board stacks over the Bela and contains the strip LED driver. 
