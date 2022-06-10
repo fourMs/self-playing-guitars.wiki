@@ -1,0 +1,1 @@
+This page will detail the different patches, that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches)
