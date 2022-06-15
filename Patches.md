@@ -17,3 +17,22 @@ This patch was made for the [International Seminar on Sonic Design](https://www.
 **Future use:**
 
 It would be fun to try this patch with different samples, different randomised pitches and different kind of triggers. The interaction with the microphone works well in this patch, although the envelope could probably use some work. Right now the envelope will re-trigger every time there's a loud percussive sound. You could probably edit this to not re-trigger a second envelope before the first envelope is done.
+
+### **IR test**
+
+**Folder name:** IR_test
+
+**Author:** Sebastian Fongen & Cagri Erdem
+
+**Event website:** none
+
+**Information:**
+
+This patch is used to test the IR proximity cameras in the Bela IDE oscilloscope. It's using the four different dac~ outputs that the oscilloscope uses.
+
+![IMG_5078](https://user-images.githubusercontent.com/96232299/173836992-3cd98ca0-f4d8-44ac-9e35-9961705f77cc.jpeg)
+Connecting the IR Proximity camera directly to the BELA chip.
+
+**Future use:**
+
+This is primarily used for testing. The code can be easily copied to be used in another iteration. As of right now we can't get a connection between the IR Proximity Camera and the BELA using the Interactive Guitar Chip v1.0, but this is planned for the near future.
