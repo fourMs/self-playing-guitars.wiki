@@ -32,7 +32,7 @@ It would be fun to try this patch with different samples, different randomised p
 
 This patch is used to test the IR proximity cameras in the Bela IDE oscilloscope. It's using the four different dac~ outputs that the oscilloscope uses.
 
-![IMG_5078 Medium](https://user-images.githubusercontent.com/96232299/173838872-d6d33c9c-4af3-4e49-8396-c2a343e69a7c.jpeg)
+![IMG_5078](https://user-images.githubusercontent.com/96232299/173839006-e7266151-ca26-46b9-90b3-6ce223b66675.jpeg)
 
 Connecting the IR Proximity camera directly to the BELA chip.
 
