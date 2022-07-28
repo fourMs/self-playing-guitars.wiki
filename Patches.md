@@ -1,6 +1,26 @@
 ### UNDER CONSTRUCTION
 
 This page will detail the different patches, that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches)
+***
+
+### **NIME 2022**
+
+**Folder name:** nime2022
+
+**Author:** Sebastian Fongen & Cagri Erdem
+
+**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html)
+
+**Information:**
+
+...
+
+
+
+**Future use:**
+
+...
+
 
 ***
 ### **Sonic Design 2022**
