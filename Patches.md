@@ -1,4 +1,25 @@
-This page give further details to the different patches that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
+This page give further details to the different patches that can be found [here](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
+***
+
+### **Fremtiden - Forskernatt på biblioteket**
+
+**Folder name:** 2022/forskernatt2022
+
+**Author:** Sebastian Fongen & Cagri Erdem
+
+**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html)
+
+**Information:**
+
+...
+
+
+
+**Future use:**
+
+...
+
+
 ***
 
 ### **NIME 2022**
