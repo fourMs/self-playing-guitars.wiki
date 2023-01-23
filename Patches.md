@@ -23,9 +23,9 @@ This page give further details to the different patches that can be found [here]
 
 ### **Oslo Skaperfestival 2022**
 
-**Folder name:** 2022/osloskaperfestival2022
-
 **Author:** Alexander Refsum Jensenius, Sebastian Fongen Langslet, Hugh Alexander von Armin & Maham Riaz
+
+**Folder name:** 2022/osloskaperfestival2022
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/oslo-skaperfestival/](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/oslo-skaperfestival/)
 
@@ -44,9 +44,9 @@ This page give further details to the different patches that can be found [here]
 
 ### **Fremtiden - Forskernatt på biblioteket**
 
-**Folder name:** 2022/forskernatt2022
-
 **Author:** Sebastian Fongen Langslet & Cagri Erdem
+
+**Folder name:** 2022/forskernatt2022
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html)
 
@@ -65,9 +65,9 @@ This page give further details to the different patches that can be found [here]
 
 ### **NIME 2022**
 
-**Folder name:** 2022/nime2022
-
 **Author:** Sebastian Fongen Langslet & Cagri Erdem
+
+**Folder name:** 2022/nime2022
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html)
 
@@ -85,9 +85,9 @@ This page give further details to the different patches that can be found [here]
 ***
 ### **Sonic Design 2022**
 
-**Folder name:** 2022/sonicdesign2022
-
 **Author:** Sebastian Fongen Langslet & Cagri Erdem
+
+**Folder name:** 2022/sonicdesign2022
 
 **Event website:** https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/sonic-design/index.html
 
@@ -103,9 +103,9 @@ It would be fun to try this patch with different samples, different randomised p
 
 ### **IR test**
 
-**Folder name:** other/IR_test
-
 **Author:** Sebastian Fongen Langslet & Cagri Erdem
+
+**Folder name:** other/IR_test
 
 **Event website:** none
 
