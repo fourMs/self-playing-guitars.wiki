@@ -5,6 +5,10 @@ The interactive extension board is divided into two parts bridged by cables. One
 Most of the modules are available in the form of break-out boards with standard 2.54mm pitch that can be for prototyping over perfboard, however, alternatively a single PCB can be fabricated to reduce time, get rid of unnecessary dangling wires and making the overall circuit more stable and robust. 
 
 
+# Update! January 2023!
+New components for the guitars have been ordered, and should arrive in the not so distant future. It's hard to say exactly when, because of the ship shortage, but we should aim to make new PCBs in 2023.
+
+
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/PCBOnHeadstock.JPG" width="500">
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/overallSystem.jpg" width="700">
