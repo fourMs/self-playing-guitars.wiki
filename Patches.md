@@ -1,5 +1,25 @@
 This page give further details to the different patches that can be found [here](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
 ***
+### **Embodied Perspectives on Musical AI (EmAI)**
+
+**Folder name:** 2022/emai2022
+
+**Author:** Alexander Refsum Jensenius, Sebastian Fongen Langslet, Hugh Alexander von Armin & Maham Riaz
+
+**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/emai/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/emai/index.html)
+
+**Information:**
+
+...
+
+
+
+**Future use:**
+
+...
+
+
+***
 
 ### **Oslo Skaperfestival 2022**
 
@@ -7,7 +27,7 @@ This page give further details to the different patches that can be found [here]
 
 **Author:** Alexander Refsum Jensenius, Sebastian Fongen Langslet, Hugh Alexander von Armin & Maham Riaz
 
-**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html)
+**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/oslo-skaperfestival/](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/oslo-skaperfestival/)
 
 **Information:**
 
