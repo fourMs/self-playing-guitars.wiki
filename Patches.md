@@ -1,11 +1,9 @@
-### UNDER CONSTRUCTION
-
-This page will detail the different patches, that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
+This page give further details to the different patches that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
 ***
 
 ### **NIME 2022**
 
-**Folder name:** nime2022
+**Folder name:** 2022/nime2022
 
 **Author:** Sebastian Fongen & Cagri Erdem
 
@@ -25,7 +23,7 @@ This page will detail the different patches, that can be found [here!](https://g
 ***
 ### **Sonic Design 2022**
 
-**Folder name:** sonicdesign2022
+**Folder name:** 2022/sonicdesign2022
 
 **Author:** Sebastian Fongen & Cagri Erdem
 
@@ -43,7 +41,7 @@ It would be fun to try this patch with different samples, different randomised p
 
 ### **IR test**
 
-**Folder name:** IR_test
+**Folder name:** other/IR_test
 
 **Author:** Sebastian Fongen & Cagri Erdem
 
