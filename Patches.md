@@ -1,11 +1,32 @@
 This page give further details to the different patches that can be found [here](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).
 ***
 
+### **Oslo Skaperfestival 2022**
+
+**Folder name:** 2022/osloskaperfestival2022
+
+**Author:** Alexander Refsum Jensenius, Sebastian Fongen Langslet, Hugh Alexander von Armin & Maham Riaz
+
+**Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html)
+
+**Information:**
+
+...
+
+
+
+**Future use:**
+
+...
+
+
+***
+
 ### **Fremtiden - Forskernatt på biblioteket**
 
 **Folder name:** 2022/forskernatt2022
 
-**Author:** Sebastian Fongen & Cagri Erdem
+**Author:** Sebastian Fongen Langslet & Cagri Erdem
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/forskernatt/index.html)
 
@@ -26,7 +47,7 @@ This page give further details to the different patches that can be found [here]
 
 **Folder name:** 2022/nime2022
 
-**Author:** Sebastian Fongen & Cagri Erdem
+**Author:** Sebastian Fongen Langslet & Cagri Erdem
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/nime/index.html)
 
@@ -46,7 +67,7 @@ This page give further details to the different patches that can be found [here]
 
 **Folder name:** 2022/sonicdesign2022
 
-**Author:** Sebastian Fongen & Cagri Erdem
+**Author:** Sebastian Fongen Langslet & Cagri Erdem
 
 **Event website:** https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/sonic-design/index.html
 
@@ -64,7 +85,7 @@ It would be fun to try this patch with different samples, different randomised p
 
 **Folder name:** other/IR_test
 
-**Author:** Sebastian Fongen & Cagri Erdem
+**Author:** Sebastian Fongen Langslet & Cagri Erdem
 
 **Event website:** none
 
