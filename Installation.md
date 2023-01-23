@@ -7,7 +7,11 @@ Detailed steps can be found [here!](https://learn.bela.io/using-bela/bela-techni
 When the card is flashed, insert it into the BELA system, plug it in to your computer and [load up the IDE!](https://github.com/fourMs/self-playing-guitars/wiki/Software-Patch-Installation)
 
 
+
+
 ***
+
+
 
 
 # Software Patch Installation
