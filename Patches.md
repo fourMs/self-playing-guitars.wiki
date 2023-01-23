@@ -3,6 +3,7 @@ This page give further details to the different patches that can be found [here]
 ### **Embodied Perspectives on Musical AI (EmAI)**
 
 **Author:** Alexander Refsum Jensenius, Sebastian Fongen Langslet, Hugh Alexander von Armin & Maham Riaz
+
 **Folder name:** 2022/emai2022
 
 **Event website:** [https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/emai/index.html](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/2022/emai/index.html)
