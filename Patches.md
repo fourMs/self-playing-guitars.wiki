@@ -1,7 +1,6 @@
 ### UNDER CONSTRUCTION
 
-This page will detail the different patches, that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches)
-***
+This page will detail the different patches, that can be found [here!](https://github.com/fourMs/self-playing-guitars/tree/master/patches). These patches are used for different events, in which you can read about [here](https://www.uio.no/ritmo/english/projects/self-playing-guitars/events/).***
 
 ### **NIME 2022**
 
